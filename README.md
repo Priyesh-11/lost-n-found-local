@@ -1,53 +1,115 @@
-# Lost & Found Platform
+# 🌐 Lost & Found Platform
 
-A modern, full-stack web application designed to help communities report and recover lost items. Built with a focus on user experience, security, and scalability.
+A production-ready, full-stack web application that helps communities report, discover, and recover lost items.  
+Built using React, FastAPI, and MySQL with a focus on scalability, security, clean architecture, and an excellent user experience.
 
-## Overview
+---
 
-This platform connects people who have lost items with those who have found them. It features a secure authentication system, real-time reporting, an intuitive dashboard, and an admin panel for managing claims. The application is built using a decoupled architecture with a React frontend and a FastAPI backend.
+## 🚀 Overview
 
-## Features
+This platform connects people who have lost items with those who have found them.  
+It includes secure authentication, advanced item filtering, a multi-step claim verification system, cloud image uploads, and an admin-controlled dashboard to manage everything.
 
-- **User Authentication**: Secure sign-up/login with email verification and password recovery.
-- **Item Reporting**: Easy-to-use forms for reporting lost and found items with image uploads.
-- **Smart Matching**: Browse and search for items with advanced filters.
-- **Claims System**: Secure claim process with status tracking (Pending, Approved, Rejected).
-- **Admin Dashboard**: Comprehensive tools for administrators to manage users, items, and claims.
-- **Responsive Design**: Fully optimized for mobile, tablet, and desktop devices.
+Features include:
+- Decoupled architecture  
+- Cloud-hosted images  
+- Email verification system  
+- Robust claim verification workflow  
+- Fully responsive UI  
 
-## Tech Stack
+---
 
-### Frontend
-- **React 18**: Component-based UI library.
-- **Tailwind CSS**: Utility-first CSS framework for styling.
-- **React Router**: Client-side routing.
-- **Axios**: HTTP client for API requests.
-- **Lucide React**: Beautiful, consistent icons.
+## ⭐ Key Features
 
-### Backend
-- **FastAPI**: High-performance Python web framework.
-- **MySQL**: Relational database for structured data storage.
-- **SQLAlchemy**: ORM for database interactions.
-- **Pydantic**: Data validation and settings management.
-- **JWT**: Secure JSON Web Token authentication.
+### 👥 User Features
+- **Secure Authentication**
+  - JWT login system  
+  - Email verification on signup  
+  - Password hashing  
+  - Password reset via email  
+- **Report Lost/Found Items**
+  - Easy structured forms  
+  - Upload multiple images  
+  - Category, location, and date tagging  
+- **Smart Search & Filters**
+  - Search by title or description  
+  - Filters for category, date, type, and status  
+- **Claiming Workflow**
+  - Submit proof with images  
+  - Track claim status  
+  - Notifications for approvals or rejections  
+- **Personal Dashboard**
+  - View reported items  
+  - Track and manage submitted claims  
+- **Modern UI/UX**
+  - Smooth transitions  
+  - Skeleton loaders  
+  - Toast notifications  
+  - Mobile-first responsiveness  
 
-### Infrastructure & Tools
-- **Cloudinary**: Cloud storage for item images.
-- **Alembic**: Database migration tool.
-- **Docker** (Optional): Containerization support.
+### 🔐 Admin Features
+- Admin-only login  
+- Review and approve/reject claims  
+- Manage all items and categories  
+- Resolve items and close cases  
+- User management  
+- System analytics and metrics  
 
-## Getting Started
+### 🛡 Security Features
+- JWT-based authentication  
+- Role-Based Access Control (RBAC)  
+- Rate limiting with SlowAPI  
+- CORS protection  
+- Password hashing with bcrypt  
+- Strong input validation using Pydantic  
 
-Follow these steps to set up the project locally.
+### ☁️ Cloud & Infrastructure
+- Cloudinary integration for images  
+- Alembic migrations  
+- SMTP email service  
+- Docker-ready backend  
 
-### Prerequisites
-- Node.js (v16+)
-- Python (v3.9+)
-- MySQL Server
+---
+
+## 🧰 Tech Stack
+
+### **Frontend**
+- React 18  
+- Tailwind CSS  
+- React Router  
+- Axios  
+- Context API  
+- Lucide Icons  
+
+### **Backend**
+- FastAPI  
+- SQLAlchemy ORM  
+- MySQL  
+- Pydantic  
+- JWT Authentication  
+- Uvicorn  
+
+### **Infrastructure**
+- Cloudinary  
+- Alembic  
+- SMTP Email  
+- Docker (optional)  
+
+---
+
+## ⚙️ Getting Started
+
+### ✔ Prerequisites
+- Node.js 16+  
+- Python 3.9+  
+- MySQL Server  
+
+---
+
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/lost-n-found.git
+git clone https://github.com/Priyesh-11/lost-n-found-local.git
 cd lost-n-found
 ```
 
@@ -139,6 +201,3 @@ lost-n-found/
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## License
-
-This project is licensed under the MIT License.
